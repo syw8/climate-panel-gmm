@@ -1,0 +1,26 @@
+# Data files are intentionally excluded.
+data/
+*.dta
+*.csv
+*.xlsx
+*.xls
+*.wf1
+
+# Generated Stata outputs
+outputs/*
+!outputs/.gitkeep
+*.log
+*.smcl
+*.gph
+*.rtf
+*.doc
+*.docx
+
+# Python cache / environment files
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+.DS_Store
+.Rhistory
