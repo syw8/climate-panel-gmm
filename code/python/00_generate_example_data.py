@@ -1,9 +1,8 @@
 """
-Generate a small simulated panel dataset for testing the preprocessing pipeline.
+Create a synthetic country-year panel for testing the preprocessing workflow.
 
-The generated file matches the expected input schema but contains synthetic
-values. It is useful for demonstrating the workflow without sharing private or
-licensed data.
+The output follows the same schema expected by the build script, but all values
+are simulated so the pipeline can be tested without using the research dataset.
 """
 
 from __future__ import annotations
